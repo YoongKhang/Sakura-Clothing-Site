@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | 樱木</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="shopstyle.css">
+  <link rel="stylesheet" href="cartstyle.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="mobile-menu-overlay" id="menuOverlay"></div>
+  
+  <header class="header">
+    <div class="logo">
+      <a href="index.html" style="text-decoration: none; color: inherit;">樱木</a>
+    </div>
+    <button class="menu-icon" id="menuToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    <nav class="nav-links" id="mainNav">
+      <a href="shop.html">SHOP</a>
+      <a href="about.html">ABOUT</a>
+      <a href="account.html">ACCOUNT</a>
+      <a href="contact.html" target="_blank">CONTACT</a>
+    </nav>
+    <div class="nav-icons">
+      <a href="cart.html" class="cart-icon" target="_blank">&#128722;<span class="cart-count">0</span></a>
+    </div>
+    <div class="icon-grid">
+      <a href="cart.html" class="cart-icon">&#128722;<span class="cart-count">0</span></a>
+      <div class="mobile-menu-icon" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="mobile-dropdown" id="mobileDropdown">
+        <div class="mobile-dropdown-header">
+          <button class="mobile-close-btn" id="mobileCloseBtn">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <a href="shop.html"><i class="fas fa-shopping-bag"></i>Shop</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+        <a href="account.html"><i class="fas fa-user"></i>Account</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-container">
+    <h1 class="cart-title">Your Shopping Cart</h1>
+    
+    <div class="cart-content">
+      <div class="cart-items">
+        <div class="empty-cart-message">
+          <p>Your cart is currently empty.</p>
+          <a href="shop.html" class="continue-shopping-btn">Continue Shopping</a>
+        </div>
+      </div>
+      
+      <div class="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-details">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span class="subtotal">RM0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span>Free</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span class="total-price">RM0.00</span>
+          </div>
+        </div>
+        <button class="checkout-btn" disabled>Proceed to Checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">樱木</a></div>
+      <br>
+      <p class="footer-copy1">
+        Contact us | 012-345 6789 | yingmuclothing@gmail.com | 
+        <i class='bx bxl-instagram-alt' ></i><i class='bx bxl-facebook bx-xs' ></i><i class='bx bxl-twitter bx-xs'></i><i class='bx bxs-phone bx-xs' ></i><i class='bx bxl-tiktok' ></i>
+      </p>
+      <br>
+      <p class="footer-copy2">FAQs<br>Terms & Conditions<br>Explore More</p>
+      <br><br>
+      <p class="footer-copy3">&copy; 2025 樱木. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+  <script>
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Cart count update
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    function updateCartCount() {
+      const count = cart.reduce((total, item) => total + item.quantity, 0);
+      document.querySelector('.cart-count').textContent = count;
+    }
+    updateCartCount();
+
+    // Mobile dropdown menu toggle
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileDropdown = document.getElementById('mobileDropdown');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+    
+    if (mobileMenuToggle && mobileDropdown && mobileCloseBtn) {
+      mobileMenuToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        mobileDropdown.classList.toggle('show');
+      });
+      
+      mobileCloseBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        mobileDropdown.classList.remove('show');
+      });
+
+      // Close dropdown when clicking outside
+      document.addEventListener('click', function(e) {
+        if (!mobileMenuToggle.contains(e.target) && !mobileDropdown.contains(e.target)) {
+          mobileDropdown.classList.remove('show');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

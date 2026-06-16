@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>樱木 | About</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="mobile-menu-overlay" id="menuOverlay"></div>
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html" style="text-decoration: none; color: inherit;">樱木</a>
+    </div>
+    <button class="menu-icon" id="menuToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    <nav class="nav-links" id="mainNav">
+      <a href="shop.html">SHOP</a>
+      <a href="about.html">ABOUT</a>
+      <a href="account.html">ACCOUNT</a>
+      <a href="contact.html" target="_blank">CONTACT</a>
+    </nav>
+    <div class="nav-icons">
+      <a href="cart.html" class="cart-icon" target="_blank">&#128722;<span class="cart-count">0</span></a>
+    </div>
+    <div class="icon-grid">
+      <a href="cart.html" class="cart-icon">&#128722;<span class="cart-count">0</span></a>
+      <div class="mobile-menu-icon" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="mobile-dropdown" id="mobileDropdown">
+        <div class="mobile-dropdown-header">
+          <button class="mobile-close-btn" id="mobileCloseBtn">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <a href="shop.html"><i class="fas fa-shopping-bag"></i>Shop</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+        <a href="account.html"><i class="fas fa-user"></i>Account</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="margin-top: 80px;">
+    <section id="about-banner">
+        <div class="page-title" style="animation: fadeInUp 1s ease-out;">About 樱木</div>
+        <p class="contact-desc" style="color: #fff; font-size: 20px; margin-top: 18px; text-shadow: 0 2px 8px #0c2340; line-height:1.3; animation: fadeInUp 1s ease-out 0.3s both;">
+          Discover our journey of passion and innovation.<br>
+          Crafting timeless fashion for the modern world.
+        </p>
+        <div style="margin-top: 40px; animation: fadeInUp 1s ease-out 0.6s both;">
+          <a href="shop.html" class="about-cta-button">
+            Explore Our Collection
+          </a>
+        </div>
+    </section>
+  </main>
+
+<!-- Animated Timeline Section -->
+<section id="about-timeline">
+  <div style="max-width:1200px;margin:0 auto;padding:0 20px;">
+    <div style="text-align:center;margin-bottom:80px;" class="scroll-animate">
+      <h2 class="about-journey-title">Our Journey</h2>
+      <p class="about-journey-subtitle">Discover the story behind our passion for fashion and commitment to excellence</p>
+    </div>
+    
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:80px;margin-bottom:100px;">
+      <div style="flex:1;min-width:320px;position:relative;" class="scroll-slide-left">
+        <div class="about-image-container">
+          <img src="images/Our story.jpg" alt="Our Story" class="about-image">
+          <div class="about-image-overlay"></div>
+        </div>
+      </div>
+      <div style="flex:2;min-width:320px;" class="scroll-slide-right">
+        <h2 class="about-section-title">Our Story</h2>
+        <p class="about-section-text">樱木 was founded with a bold vision: to make online shopping effortless, accessible, and enjoyable for everyone. What began as a humble local marketplace has grown into a trusted global platform — bringing together curated fashion, timeless design, and a seamless customer experience.</p>
+        <div class="about-stats-container">
+          <div class="about-stat-card scroll-scale stagger-1">
+            <div class="about-stat-number">5+</div>
+            <div class="about-stat-label">Years of Excellence</div>
+          </div>
+          <div class="about-stat-card scroll-scale stagger-2">
+            <div class="about-stat-number">10K+</div>
+            <div class="about-stat-label">Happy Customers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:80px;margin-bottom:100px;flex-direction:row-reverse;">
+      <div style="flex:1;min-width:320px;position:relative;" class="scroll-slide-right">
+        <div class="about-image-container">
+          <img src="images/Our vision.jpg" alt="Our Vision" class="about-image">
+          <div class="about-image-overlay"></div>
+        </div>
+      </div>
+      <div style="flex:2;min-width:320px;" class="scroll-slide-left">
+        <h2 class="about-section-title">Our Vision</h2>
+        <p class="about-section-text">Our vision is to become the world's most customer-centric shopping destination. We empower individuals and small businesses by offering a platform where quality, innovation, and convenience converge — redefining how people shop online.</p>
+        <div class="about-highlight-box scroll-fade-scale">
+          <h3 class="about-highlight-title">Innovation at Heart</h3>
+          <p class="about-highlight-text">We continuously evolve our platform to meet the changing needs of modern shoppers, leveraging cutting-edge technology to create seamless experiences.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:80px;">
+      <div style="flex:1;min-width:320px;position:relative;" class="scroll-slide-left">
+        <div class="about-image-container">
+          <img src="images/Our values.jpg" alt="Our Values" class="about-image">
+          <div class="about-image-overlay"></div>
+        </div>
+      </div>
+      <div style="flex:2;min-width:320px;" class="scroll-slide-right">
+        <h2 class="about-section-title">Our Values</h2>
+        <p class="about-section-text">At <strong>樱木</strong>, our values are at the core of everything we do:</p>
+        <div class="about-values-grid">
+          <div class="about-value-card scroll-scale stagger-1">
+            <h4 class="about-value-title">Integrity</h4>
+            <p class="about-value-text">We are honest, transparent, and accountable in all our actions.</p>
+          </div>
+          <div class="about-value-card scroll-scale stagger-2">
+            <h4 class="about-value-title">Innovation</h4>
+            <p class="about-value-text">We embrace change and continually improve through technology.</p>
+          </div>
+          <div class="about-value-card scroll-scale stagger-3">
+            <h4 class="about-value-title">Customer First</h4>
+            <p class="about-value-text">Every decision is made with your experience in mind.</p>
+          </div>
+          <div class="about-value-card scroll-scale stagger-4">
+            <h4 class="about-value-title">Sustainability</h4>
+            <p class="about-value-text">We are committed to protecting the planet for future generations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Quote Section -->
+<section class="about-quote-section">
+  <div class="about-quote-content scroll-animate">
+    <blockquote class="about-quote-text">
+      "Luxury is in each detail."
+    </blockquote>
+    <p class="about-quote-author">
+      — 樱木 Philosophy
+    </p>
+  </div>
+</section>
+
+<script>
+// Intersection Observer for scroll animations
+document.addEventListener('DOMContentLoaded', function() {
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate');
+      }
+    });
+  }, observerOptions);
+
+  // Observe all elements with scroll animation classes
+  const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-slide-left, .scroll-slide-right, .scroll-scale, .scroll-fade-scale');
+  animatedElements.forEach(el => observer.observe(el));
+});
+</script>
+
+  <!-- Scroll Behavior Script -->
+  <script>
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      updateCartCount();
+      function updateCartCount() {
+        const count = cart.reduce((total, item) => total + item.quantity, 0);
+        document.querySelector('.cart-count').textContent = count;
+      }
+    });
+  </script>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const backToTopBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+      backToTopBtn.addEventListener('click', function() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile menu toggle
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('mainNav');
+      const menuOverlay = document.getElementById('menuOverlay');
+      menuToggle.addEventListener('click', function() {
+        navLinks.classList.toggle('open');
+        menuOverlay.classList.toggle('active');
+      });
+      menuOverlay.addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        menuOverlay.classList.remove('active');
+      });
+      
+      // Mobile dropdown menu toggle
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileDropdown = document.getElementById('mobileDropdown');
+      const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+      
+      if (mobileMenuToggle && mobileDropdown) {
+        mobileMenuToggle.addEventListener('click', function(e) {
+          e.stopPropagation();
+          mobileDropdown.classList.toggle('show');
+        });
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+          if (!mobileMenuToggle.contains(e.target) && !mobileDropdown.contains(e.target)) {
+            mobileDropdown.classList.remove('show');
+          }
+        });
+      }
+
+      if (mobileCloseBtn) {
+        mobileCloseBtn.addEventListener('click', function() {
+          mobileDropdown.classList.remove('show');
+        });
+      }
+    });
+  </script>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">樱木</a></div>
+      <br>
+      <p class="footer-copy1">
+        Contact us | 012-345 6789 | yingmuclothing@gmail.com | 
+        <i class='bx bxl-instagram-alt' ></i><i class='bx bxl-facebook bx-xs' ></i><i class='bx bxl-twitter bx-xs'></i><i class='bx bxs-phone bx-xs' ></i><i class='bx bxl-tiktok' ></i>
+      </p>
+      <br>
+      <p class="footer-copy2">FAQs<br>Terms & Conditions<br>Explore More</p>
+      <br><br>
+      <p class="footer-copy3">&copy; 2025 樱木. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
